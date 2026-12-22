@@ -35,7 +35,7 @@ const education = [
     score: '70%',
     scoreLabel: 'Percentage',
     color: '#f59e0b',
-    highlights: ['Physics', 'Chemistry', 'Mathematics', 'Computer Science'],
+    highlights: ['Physics', 'Chemistry', 'Mathematics', 'Biology'],
   },
 ];
 

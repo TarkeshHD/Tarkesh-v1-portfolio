@@ -62,6 +62,36 @@ const projects = [
     accentBg: 'from-violet-500/10 to-transparent',
     backDetail: 'Separate namespaces per tier, horizontal pod autoscaling, ALB Ingress Controller for secure traffic routing, ConfigMaps for env management.',
   },
+  {
+    icon: Layers,
+    title: 'Three-Tier App on AKS',
+    subtitle: 'React + Node.js + MongoDB on Azure',
+    description:
+      'Production-grade three-tier app: React frontend, Node.js backend, MongoDB database. Containerized all layers with Docker, pushed to Azure Container Registry, orchestrated on Azure Kubernetes Service with isolated namespaces. Azure Application Gateway Ingress for external routing.',
+    tags: ['AKS', 'ACR', 'Docker', 'React', 'Node.js', 'MongoDB', 'App Gateway', 'Kubernetes'],
+    metrics: [
+      { label: 'Tiers', value: '3-tier' },
+      { label: 'Infra', value: 'Cloud-native' },
+    ],
+    color: '#0078d4',
+    accentBg: 'from-sky-500/10 to-transparent',
+    backDetail: 'Separate namespaces per tier, Horizontal Pod Autoscaling, Application Gateway Ingress Controller for secure traffic routing, ConfigMaps and Key Vault for env management.',
+  },
+  {
+    icon: Globe,
+    title: 'Full-Stack App on Azure PaaS',
+    subtitle: 'Static Web Apps + App Service on Azure',
+    description:
+      'Serverless-style full-stack web app: React frontend hosted on Azure Static Web Apps, Node.js REST API deployed on Azure App Service. Automated CI/CD builds via GitHub Actions with custom domain routing and managed SSL certificates.',
+    tags: ['App Service', 'Static Web Apps', 'GitHub Actions', 'React', 'Node.js', 'Azure CDN', 'SSL'],
+    metrics: [
+      { label: 'Hosting', value: 'Managed' },
+      { label: 'Workflow', value: 'CI/CD' },
+    ],
+    color: '#22d3ee',
+    accentBg: 'from-cyan-500/10 to-transparent',
+    backDetail: 'Global CDN edge caching for static assets, auto-scaling App Service Plan, staging slots for zero-downtime deployments, and managed identity for secure backend secrets.',
+  },
 ];
 
 export default function Projects() {
