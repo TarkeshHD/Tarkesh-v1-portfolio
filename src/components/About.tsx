@@ -17,7 +17,7 @@ function useReveal() {
 }
 
 const highlights = [
-  { icon: Briefcase, label: '1+ Year Experience', sub: 'AWS & Azure' },
+  { icon: Briefcase, label: '2 Years Experience', sub: 'AWS & Azure' },
   { icon: MapPin, label: 'Bangalore, India', sub: 'Open to remote' },
   { icon: GraduationCap, label: 'B.E. CSE', sub: 'JIT, Davangere · CGPA 8' },
   { icon: User, label: 'Quick Learner', sub: 'Team collaborator' },
@@ -62,7 +62,7 @@ export default function About() {
                   style={{ boxShadow: '0 0 30px rgba(0,212,255,0.25), 0 0 60px rgba(0,212,255,0.1)' }}
                 >
                   <img
-                    src="/image.png"
+                    src={`${import.meta.env.BASE_URL}image.png`}
                     alt="Tarkesh H D"
                     className="w-full h-full object-cover"
                   />
@@ -73,7 +73,7 @@ export default function About() {
                   className="absolute -bottom-2 left-1/2 -translate-x-1/2 glass border-glow rounded-xl px-4 py-2 flex items-center gap-2 whitespace-nowrap"
                   style={{ boxShadow: '0 4px 20px rgba(0,212,255,0.2)' }}
                 >
-                  <div className="text-lg font-bold text-gradient font-['Space_Grotesk']">1+</div>
+                  <div className="text-lg font-bold text-gradient font-['Space_Grotesk']">2</div>
                   <div className="text-xs text-slate-400 leading-tight">Years<br/>Experience</div>
                 </div>
 
