@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import Hero3D from './Hero3D';
 import { Github, Linkedin, Mail, Phone, ChevronDown, Terminal, Server, GitBranch } from 'lucide-react';
 
-const roles = ['Cloud & DevOps Engineer', 'AWS Specialist', 'CI/CD Architect', 'Kubernetes Engineer'];
+const roles = ['Cloud & DevOps Engineer', 'AWS Specialist', 'CI/CD Architect'];
 
 export default function HeroSection() {
   const [roleIdx, setRoleIdx] = useState(0);
